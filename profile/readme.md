@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/cinder-banner.png" alt="Cinder — Discord, refined." width="100%" />
+  <img src="./assets/cinder-banner.png" alt="Cinder — Discord, reimagined" width="100%" />
   <h1>Cinder</h1>
-  <p><strong>Discord, refined.</strong></p>
+  <p><strong>Discord, reimagined</strong></p>
   <p>A customizable third-party Discord client modification built around plugins, themes and community contributions.</p>
   <p>
     <a href="https://cinderclient.xyz"><img src="https://img.shields.io/badge/Website-E63950?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
